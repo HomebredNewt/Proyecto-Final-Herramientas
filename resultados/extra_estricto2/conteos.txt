@@ -1,0 +1,4 @@
+Configuración: modelo_chat=qwen3:1.7b, modelo_embedding=embeddinggemma, k=3, ajuste=estricto2, prefijos=no, preguntas=preguntas_extra.csv
+Evidencia recuperada (automático): 2 de 4
+Abstenciones (automático): 2 de 2
+Respuestas correctas y respaldadas: requiere lectura humana (ver INFORME.md)

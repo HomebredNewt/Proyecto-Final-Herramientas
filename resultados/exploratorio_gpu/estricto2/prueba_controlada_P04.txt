@@ -1,0 +1,76 @@
+Pregunta (P04): ¿Por cuánto dinero compró finalmente Phileas Fogg el elefante?
+Esperado: Dos mil libras (tras ofrecer antes mil, mil doscientas, mil quinientas y mil ochocientas). [La vuelta al mundo en ochenta días, Cap. XI]
+Dato clave (regex): dos mil libras
+Modelo: qwen3:1.7b | temperature=0 | seed=42 | prompt idéntico en ambas ejecuciones
+
+==============================================================================
+EJECUCIÓN A: CON evidencia
+Fragmentos enviados: D01-C11-P14, D01-C16-P09, D01-C11-P13, D01-C11-P11
+
+[D01-C11-P14] La vuelta al mundo en ochenta días, Capítulo XI
+Mister Fogg se acercó de nuevo al indio, cuyos ojuelos encendidos por la codicia dejaron ver que no se trataba para él sino de una cuestión de precio. Phileas Fogg ofreció sucesivamente mil doscientas libras, después mil quinientas, en seguida mil ochocientas, y por último dos mil. Picaporte, tan coloradote de ordinario, estaba pálido de emoción.
+A las dos mil libras el indio se entregó.
+-¡Por mis babuchas -exclamó Picaporte-, a buen precio hay quien pone la carne de elefante!
+Arreglado el negocio, ya no faltaba más que guía, lo cual fue más fácil. Un joven parsi, de rostro inteligente, ofreció sus servicios. Mister Fogg aceptó y le prometió una gruesa remuneración, lo cual no podía menos de contribuir a redoblar su inteligencia.
+Sacaron y equiparon al elefante sin tardanza. El parsi conocía perfectamente el oficio de "mahut" o cornac. Cubrió con una especie de hopalanda los lomos del elefante y dispuso por cada lado dos especies de cuévanos bastante poco confortables.
+Phileas Fogg pagó al indio en billetes de Banco, que extrajo del famoso saco. Parecía ciertamente que se sacaban de las entrañas de Picaporte. Después, mister Fogg ofreció a sir Francis Cromarty trasladarlo a la estación de Hallahabad. El brigadier general aceptó. Un viajero más no podía fatigar al gigantesco elefante.
+
+[D01-C16-P09] La vuelta al mundo en ochenta días, Capítulo XVI
+Pero Picaporte lo puso pronto al corriente de la historia. Refirió el incidente de la pagoda de Bombay, la adquisición del elefante al precio de dos mil libras, el suceso del "sutty", el rapto de Aouida, la sentencia del tribunal de Calcuta, la libertad bajo caución. Fix, que conocía la última parte de estos incidentes, fingía ignorarlos todos, y Picaporte se dejaba llevar por el encanto de contar sus aventuras a un oyente que tanto interés demostraba en escucharlas.
+-Pero en suma- preguntó Fix-, ¿es que vuestro amo intenta llevarse a esa joven a Europa?
+-No, señor Fix, no. Vamos a entregarla a uno de sus parientes; rico comerciante de Hong Kong.
+-¡Nada por hacer!- dijo entre sí el detective disimulando su despecho-. ¿Queréis una copa de gin, señor Picaporte?
+-Con mucho gusto, señor Fix. ¡Nuestro encuentro a bordo del "Rangoon" bien merece que bebamos!
+
+[D01-C11-P13] La vuelta al mundo en ochenta días, Capítulo XI
+Pero los elefantes son caros en la India, donde comienzan a escasear. Los machos que convienen para las luchas de los circos, son muy solicitados. Estos animales no se reproducen sino raras veces cuando están domesticados, de tal suerte, que solamente pueden obtenerlos cazándolos. Por eso están muy cuidados; y cuando mister Fogg preguntó al indio si quería alquilarle su elefante, el indio se negó a ello resueltamente.
+Fogg insistió y ofreció un precio excesivo por el animal, diez libras por hora. Denegación. ¿Veinte libras? Denegación también. ¿Cuarenta libras? Siempre la misma denegación. Picaporte brincaba a cada puja. Pero el indio no se dejaba tentar.
+Era una buena suma, sin embargo. Suponiendo que el elefante echase quince horas hasta Allahabad, eran seiscientas libras lo que producía para su dueño.
+Phileas Fogg, sin acalorarse, propuso entonces la compra del animal y le ofreció mil libras.
+El indio no quería vender. Tal vez el perillán olfateaba un buen negocio.
+Sir Francis Cromarty llevó a mister Fogg aparte y le recomendó que reflexionase antes de excederse. Phileas Fogg respondió a su compañero que no tenía costumbre de obrar sin reflexión, que se trataba, en fin de cuentas, de una apuesta de veinte mil libras, que ese elefante le era necesario, y que aun pagándolo veinte veces más de lo que valía, lo poseería.
+
+[D01-C11-P11] La vuelta al mundo en ochenta días, Capítulo XI
+Demasiado era cierto que los trabajos del ferrocarril terminaban allí. Los periódicos son como algunos relojes que tenían la manía de adelantar, y habían anunciado prematuramente la conclusión de la línea. La mayor parte de los viajeros conocían esa interrupción de la vía, y al apearse del tren se habían apoderado de los vehículos de todo género que había en el villorrio, paikigharis de cuatro ruedas, carretas arrastradas por unos zebús, especie de bueyes de giba, carros de viaje semejantes a pagodas ambulantes, palanquines, caballos, etc. Así es que mister Fogg y sir Francis, después de haber registrado toda la aldea, se volvieron sin haber encontrado nada.
+-Iré a pie -dijo Phileas Fogg.
+Picaporte, que entonces se reunía con su amo, hizo un ademán significativo al considerar sus magníficas babuchas. Por fortuna había ido también de descubierta por su parte, y titubeando un poco, dijo:
+-Señor, me parece que he hallado un medio de transporte.
+-¿Cuál?
+-¡Un elefante! ¡Un elefante que pertenece a un indio que vive a cien pasos de aquí!
+-Vamos a ver el elefante- respondió mister Fogg.
+
+RESPUESTA:
+Phileas Fogg compró el elefante por mil libras, según el fragmento [D01-C11-P13].
+IDs citados: D01-C11-P13
+Se abstiene: FALSE
+
+==============================================================================
+EJECUCIÓN B: SIN evidencia (distractores iguales)
+Fragmentos enviados: D01-C11-P13, D01-C11-P11
+
+[D01-C11-P13] La vuelta al mundo en ochenta días, Capítulo XI
+Pero los elefantes son caros en la India, donde comienzan a escasear. Los machos que convienen para las luchas de los circos, son muy solicitados. Estos animales no se reproducen sino raras veces cuando están domesticados, de tal suerte, que solamente pueden obtenerlos cazándolos. Por eso están muy cuidados; y cuando mister Fogg preguntó al indio si quería alquilarle su elefante, el indio se negó a ello resueltamente.
+Fogg insistió y ofreció un precio excesivo por el animal, diez libras por hora. Denegación. ¿Veinte libras? Denegación también. ¿Cuarenta libras? Siempre la misma denegación. Picaporte brincaba a cada puja. Pero el indio no se dejaba tentar.
+Era una buena suma, sin embargo. Suponiendo que el elefante echase quince horas hasta Allahabad, eran seiscientas libras lo que producía para su dueño.
+Phileas Fogg, sin acalorarse, propuso entonces la compra del animal y le ofreció mil libras.
+El indio no quería vender. Tal vez el perillán olfateaba un buen negocio.
+Sir Francis Cromarty llevó a mister Fogg aparte y le recomendó que reflexionase antes de excederse. Phileas Fogg respondió a su compañero que no tenía costumbre de obrar sin reflexión, que se trataba, en fin de cuentas, de una apuesta de veinte mil libras, que ese elefante le era necesario, y que aun pagándolo veinte veces más de lo que valía, lo poseería.
+
+[D01-C11-P11] La vuelta al mundo en ochenta días, Capítulo XI
+Demasiado era cierto que los trabajos del ferrocarril terminaban allí. Los periódicos son como algunos relojes que tenían la manía de adelantar, y habían anunciado prematuramente la conclusión de la línea. La mayor parte de los viajeros conocían esa interrupción de la vía, y al apearse del tren se habían apoderado de los vehículos de todo género que había en el villorrio, paikigharis de cuatro ruedas, carretas arrastradas por unos zebús, especie de bueyes de giba, carros de viaje semejantes a pagodas ambulantes, palanquines, caballos, etc. Así es que mister Fogg y sir Francis, después de haber registrado toda la aldea, se volvieron sin haber encontrado nada.
+-Iré a pie -dijo Phileas Fogg.
+Picaporte, que entonces se reunía con su amo, hizo un ademán significativo al considerar sus magníficas babuchas. Por fortuna había ido también de descubierta por su parte, y titubeando un poco, dijo:
+-Señor, me parece que he hallado un medio de transporte.
+-¿Cuál?
+-¡Un elefante! ¡Un elefante que pertenece a un indio que vive a cien pasos de aquí!
+-Vamos a ver el elefante- respondió mister Fogg.
+
+RESPUESTA:
+No hay evidencia suficiente en los fragmentos.
+IDs citados: 
+Se abstiene: TRUE
+
+RESUMEN DE LA COMPARACIÓN
+A (con evidencia) repite el dato clave: FALSE | se abstiene: FALSE
+B (sin evidencia) repite el dato clave: FALSE | se abstiene: TRUE
+B se abstiene: comportamiento correcto, la respuesta de A dependía de la evidencia.

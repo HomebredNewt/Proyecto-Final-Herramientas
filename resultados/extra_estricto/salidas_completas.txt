@@ -1,0 +1,235 @@
+==============================================================================
+E01 (condición o excepción, respondible)
+Pregunta: 
+¿Cuánto cobraba Hans por semana y qué día se le pagaba?
+Esperado: Tres rixdales por semana; se le pagaba los sábados por la noche (condición indispensable de su contrato). [Viaje al centro de la Tierra, Cap. 11] (evidencia: D03-C11-P05)
+
+PASAJES ENVIADOS AL MODELO:
+  D03-C33-P02  similitud=0.493
+  D03-C11-P05  similitud=0.471
+  D03-C14-P10  similitud=0.454
+
+[D03-C33-P02] Viaje al centro de la Tierra, Capítulo 33
+Me acuerdo entonces que el profesor, antes de nuestra partida, calculaba en treinta leguas la longitud de aquel mar subterráneo, y habíamos recorrido ya un espacio tres veces mayor sin que las costas del Sur se divisasen aún.
+—Es que no descendemos —prosiguió el profesor—. Todo esto es tiempo perdido, y, como comprenderás, no he venido tan lejos para hacer una excursión en bote por un estanque.
+¡Llama a esta travesía una excursión en bote, y a este mar un estanque!
+—Pero —le contesto yo—, desde el momento en que hemos seguido el camino indicado por Saknussemm
+—Esa es precisamente la cuestión. ¿Hemos realmente seguido este camino? ¿Hubo de encontrar Saknussemm esta extensión de agua? ¿La atravesó? ¿No nos habrá engañado ese arroyuelo que tomamos por guía?
+—En todo caso, no nos debe pesar el haber llegado hasta aquí. Este espectáculo es magnífico, y...
+—¿Quién piensa en espectáculos? Me he propuesto un objetivo y mi deseo es alcanzarlo. ¡No me hables, pues, de espectáculos!
+Tomo de la advertencia buena nota, y dejo al profesor que se muerda los labios de impaciencia. A las cinco, reclama Hans su paga, y se le entregan tres rixdales.
+
+[D03-C11-P05] Viaje al centro de la Tierra, Capítulo 11
+Su compromiso con mi tío no expiraba a nuestra llegada a Stapi; sino que permanecería a su servicio todo el tiempo que exigiesen nuestras excursiones científicas, mediante una retribución de tres rixdales semanales. Pero se estipuló expresamente que esta suma sería abonada a Hans los sábados por la noche, condición sine qua non de su compromiso.
+Se estableció la partida para el día 16 de junio. Quiso mi tío entregar al cazador las arras del contrato; pero éste las rechazó con una sola palabra.
+—Efter —dijo secamente.
+Después la tradujo el profesor en voz alta, para que me enterase.
+Una vez cerrado el trato, se fue nuestro guía, sin mover más que las piernas, cual si fuese de una sola pieza.
+—He aquí un hombre famoso —exclamó mi tío al verle ir—; pero lo que menos sospecha es el maravilloso papel que el porvenir le reserva.
+—¿Nos acompañará hasta...?
+—Sí, hasta el centro de la tierra.
+Aún tenían que transcurrir cuarenta y ocho horas, que, con harto sentimiento mío, me vi precisado a invertir en los preparativos de marcha. Pusimos nuestros cinco sentidos y potencias en disponer cada objeto del modo más ventajoso: los instrumentos a un lado, las armas al otro, las herramientas en este paquete, los víveres en aquel otro, agrupándolo todo en cuatro divisiones principales.
+
+[D03-C14-P10] Viaje al centro de la Tierra, Capítulo 14
+Mi tío pagó sin regatear. Un hombre que partía para el centro de la tierra no había de parar la atención en unos miserables rixdales. Arreglado este punto, dio Hans la señal de partida, y algunos instantes después habíamos salido de Stapi.
+
+RESPUESTA REAL:
+[D03-C11-P05] tres rixdales semanales; [D03-C33-P02] sábados por la noche
+IDs citados: D03-C11-P05, D03-C33-P02
+
+==============================================================================
+E02 (directa (cifras cercanas), respondible)
+Pregunta: 
+¿A qué velocidad máxima puede navegar el Nautilus con su hélice a pleno rendimiento según el capitán Nemo?
+Esperado: Cincuenta millas por hora (en otros pasajes se mencionan 20, 26, 35 y 40 millas por hora como velocidades de marcha). [Veinte mil leguas de viaje submarino, Primera parte, Cap. XII] (evidencia: D02-C12-P11)
+
+PASAJES ENVIADOS AL MODELO:
+  D02-C37-P18  similitud=0.641
+  D02-C31-P02  similitud=0.629
+  D02-C13-P07  similitud=0.610
+
+[D02-C37-P18] Veinte mil leguas de viaje submarino, Segunda Parte: Capítulo XIII
+A unos trescientos metros, tal y como había previsto el capitán Nemo, flotábamos ya bajo la superficie ondulada de la banca de hielo. Pero el Nautílus se sumergió aún más hasta alcanzar una profundidad de ochocientos metros. A esa profundidad, la temperatura del agua, de doce grados en la superficie, no acusaba ya más que diez. Se habían ganado dos grados. Obvio es decir que la temperatura del Nautilus, elevada por sus aparatos de calefacción, se mantenía a una graduación muy superior. Todas las maniobras iban realizándose con una extraordinaria precisión.
+-Pasaremos -dijo Conseil.
+-Estoy seguro de ello -respondí con una profunda convicción.
+Bajo el mar libre, el Nautilus tomó directamente el camino del Polo, sin apartarse del quincuagésimo segundo meridiano. De los 67º 30' a los 90º había veintidós grados y medio de latitud por recorrer, es decir, poco más de quinientas leguas. El Nautilus cobró una velocidad media de veintiséis millas por hora -la velocidad de un tren expreso -que, de mantenerla, fijaba en cuarenta horas el tiempo necesario para alcanzar el Polo.
+
+[D02-C31-P02] Veinte mil leguas de viaje submarino, Segunda Parte: Capítulo VII
+Fue evidente para mí que ese mar, cercado por todas partes por la tierra firme de la que huía, no agradaba al capitán Nemo. Sus aguas y sus brisas debían traerle muchos recuerdos y tal vez pesadumbres. En el Mediterráneo no tenía esa libertad de marcha y esa independencia de maniobras que le dejaban los océanos, y su Nautilus debía sentirse incómodo entre las costas demasiado cercanas de África y de Europa.
+Navegamos, pues, a una velocidad de veinticinco millas por hora, lo que equivale a doce leguas de cuatro kilómetros. Obvio es decir que Ned Land, muy a su pesar, debió renunciar a sus proyectos de evasión, en la imposibilidad de servirse de un bote llevado a una marcha de doce o trece metros por segundo. Salir del Nautilus en esas condiciones hubiera sido una maniobra tan imprudente como saltar en marcha de un tren a esa velocidad. Además, nuestro submarino no emergió a la superficie más que por la noche, a fin de renovar su provisión de aire, confiando la dirección de su rumbo a las solas indicaciones de la brújula y de la corredera.
+
+[D02-C13-P07] Veinte mil leguas de viaje submarino, Primera parte: Capítulo XIII
+-Que sólo la electricidad podía darme -se apresuró a decir el capitán Nemo-. Le repito que el poder dinámico de mi maquinaria es casi infinito. Las bombas del Nautilus tienen una fuerza prodigiosa, lo que pudo usted comprobar cuando vio sus columnas de agua precipitarse como un torrente sobre el Abraham Líncoln. Por otra parte, no me sirvo de los depósitos suplementarios más que para alcanzar profundidades medias de mil quinientos a dos mil metros, con el fin de proteger mis aparatos. Pero cuando tengo el capricho de visitar las profundidades del océano, a dos o tres leguas por debajo de su superficie, empleo maniobras más largas, pero no menos infalibles. -¿Cuáles, capitán?
+-Esto me obliga naturalmente a revelarle cómo se maneja el Nautilus.
+-Estoy impaciente por saberlo.
+
+RESPUESTA REAL:
+No hay evidencia suficiente en los fragmentos.
+IDs citados: (ninguno)
+
+==============================================================================
+E03 (paráfrasis, respondible)
+Pregunta: 
+¿Con qué gas llenó el doctor el globo para hacerlo ascender?
+Esperado: Con gas hidrógeno. [Cinco semanas en globo, Cap. VII] (evidencia: D04-C07-P01)
+
+PASAJES ENVIADOS AL MODELO:
+  D04-C07-P02  similitud=0.641
+  D04-C33-P04  similitud=0.628
+  D04-C25-P03  similitud=0.620
+
+[D04-C07-P02] Cinco semanas en globo, Capítulo VII
+Dando al globo esta capacidad de cuarenta y cuatro mil ochocientos cuarenta y siete pies cúbicos y llenándolo, en lugar de aire, de gas hidrógeno, que, por ser catorce veces y media más ligero, sólo pesa doscientas setenta y seis libras, se produce una ruptura de equilibrio, es decir una diferencia de tres mil setecientas veinticuatro libras. Esta diferencia entre el peso del gas contenido en el globo y el peso del aire circundante constituye la fuerza ascensional del aeróstato.
+Sin embargo, si se introdujesen en el globo los cuarenta y cuatro mil ochocientos cuarenta y siete pies cúbicos de gas de que hablamos, éste quedaría totalmente lleno, cosa inadmisible, pues, a medida que el globo sube a las capas menos densas del aire, el gas que contiene tiende a dilatarse y no tardaría en romper la envoltura. Así pues no se suelen llenar más que dos terceras partes. Pero el doctor, a consecuencia de cierto proyecto que solamente él conocía, resolvió no llenar más que la mitad de su aeróstato, y como tenía que llevar cuarenta y cuatro mil ochocientos cuarenta y siete pies cúbicos de hidrógeno, dio a su globo una capacidad casi doble. Lo concibió con esa forma alargada que se sabe es la preferible. El diámetro horizontal era de cincuenta pies y el vertical de setenta y cinco; así obtuvo un esferoide, cuya capacidad ascendía, en cifras redondas, a noventa mil pies cúbicos.
+
+[D04-C33-P04] Cinco semanas en globo, Capítulo XXXIII
+El doctor sabía que, a causa de la pérdida del hidrógeno del primer globo, su fuerza ascensional había sufrido una reducción de unas novecientas libras. Así pues, tuvo que basarse en esta diferencia para reconstruir su equilibrio. El nuevo Victoria tenía una capacidad de sesenta y siete mil pies y contenía treinta y tres mil cuatrocientos ochenta pies cúbicos de gas. El aparato de dilatación parecía hallarse en buen estado, y la espita y el serpentín no habían experimentado deterioro alguno.
+La fuerza ascensional del nuevo globo era, pues, de unas tres mil libras. Sumando el peso del aparato, de los viajeros, de la provisión de agua, de la barquilla y sus accesorios, y embarcando cincuenta galones de agua y cien libras de carne fresca, el doctor llegaba a un total de dos mil ochocientas treinta libras.
+Podía, por tanto, llevar para los casos imprevistos ciento setenta libras de lastre, en cuyo caso el aeróstato se hallaría equilibrado con el aire.
+
+[D04-C25-P03] Cinco semanas en globo, Capítulo XXV
+Aquella masa compacta había aparecido hacia las ocho de la mañana, y a las once alcanzaba el disco del sol, que desapareció por completo detrás de aquella tupida cortina. En ese mismo momento, la parte inferior de la nube abandonaba la línea del horizonte, que brillaba con una luz copiosa.
+-No es más que una nube aislada -dijo el doctor-, y no podemos contar mucho con ella. Mira, Dick, sigue teniendo exactamente la misma forma que esta mañana.
+-En efecto, Samuel, ahí no hay ni lluvia, ni viento, al menos para nosotros.
+-Eso es lo que me temo, pues se mantiene a una gran altura.
+-Samuel, ¿y si fuésemos a buscar la nube, ya que no quiere descargar sobre nosotros?
+-No creo que nos sirva de mucho -respondió el doctor-; será un consumo más considerable de gas y, por consiguiente, de agua. Pero, en nuestra situación, debemos intentarlo todo; vamos a subir.
+El doctor activó al máximo la llama del soplete en las espirales del serpentín. Se produjo un calor violento, y el globo se elevó bajo la acción del hidrógeno dilatado.
+
+RESPUESTA REAL:
+[D04-C07-P02]
+IDs citados: D04-C07-P02
+
+==============================================================================
+E04 (sin respuesta (mismo tema que E01), sin respuesta)
+Pregunta: 
+¿Cuántos años tenía Hans?
+Esperado: No hay evidencia suficiente: el corpus no da la edad de Hans. [] (evidencia: )
+
+PASAJES ENVIADOS AL MODELO:
+  D03-C23-P06  similitud=0.445
+  D03-C29-P01  similitud=0.441
+  D03-C22-P05  similitud=0.437
+
+[D03-C23-P06] Viaje al centro de la Tierra, Capítulo 23
+La galería se llenaba de vapores, en tanto que se formaba un arroyo que iba a perderse en las sinuosidades subterráneas. No tardamos en gustar nuestros primeros sorbos.
+—¡Oh, qué placer tan grande! ¡Qué incomparable voluptuosidad! ¿Qué agua era aquélla? ¿De dónde venía? Poco nos importaba. Era agua, y, aunque caliente aún, devolvía al corazón la vida que casi se le escapaba. Yo bebía sin descanso y sin saborearla siquiera.
+Hasta después de un minuto de goce, no exclamé:
+—Es agua ferruginosa
+—Excelente para el estómago —replicó mi tío—, y de una mineralización muy intensa. He aquí un viaje que nos reportará los mismos frutos que si hubiésemos ido a Spa o a Toeplitz.
+—¡Oh, qué buena es!
+—¡Ya lo creo! como extraída a dos leguas debajo de tierra; tiene un sabor a tinta que no es desagradable, por cierto. ¡Qué problema nos ha resuelto este Hans! Propongo que le demos su nombre a este saludable arroyuelo.
+—Me perece muy bien —exclamé yo.
+Y quedó bautizado el arroyo con el nombre de Hans–Bach.
+Hans no se envaneció demasiado. Después de apagar su sed, se recostó en un rincón con su calma acostumbrada.
+—Ahora —dije yo—, convendría no dejar perder esta agua.
+—¿Para qué la queremos? —respondió el profesor—, Creo que este manantial debe ser inagotable.
+
+[D03-C29-P01] Viaje al centro de la Tierra, Capítulo 29
+Capítulo 29
+Cuando volví en mí, me encontré en una semioscuridad, tendido sobre unas mantas. Mi tío velaba, espiando sobre mi rostro un resto de existencia. A mi primer suspiro, estrechó mi mano: a mi primera mirada, lanzó un grito de júbilo.
+—¡Vive! ¡Vive! —exclamó.
+—Sí —respondí con voz débil.
+—¡Hijo mío! —dijo abrazándome—, ¡te has salvado!
+Me conmovió vivamente el acento con que pronunció estas palabras, y aun me impresionaron más los asiduos cuidados que hubo de prodigarme. Era preciso llegar a tales trances para provocar en el profesor semejantes expansiones de afecto.
+En aquel momento llegó Hans; y, al ver mi mano entre las de mi tío, me atreveré a afirmar que sus ojos delataron una viva satisfacción interior.
+—God dag —dijo.
+—Buenos días, Hans, buenos días —murmuré—. Y ahora, tío, dígame usted dónde nos encontramos en este momento.
+—Mañana, Axel, mañana. Hoy estás demasiado débil aún; te he llenado la cabeza de compresas y no conviene que se corran: duerme, pues, hijo mío; mañana lo sabrás todo.
+—Pero dígame usted, por lo menos, qué día y qué hora tenemos.
+—Son las once de la noche del domingo 9 de agosto, y no te permito que me interrogues de nuevo antes del día 10 de este mes.
+
+[D03-C22-P05] Viaje al centro de la Tierra, Capítulo 22
+¿A dónde encaminaba sus pasos? ¿Trataría de abandonarnos? Mi tío dormía a pierna suelta. Quise gritar, pero mi voz se apagó entre mis secos labios. La oscuridad se había hecho profunda, y se acallaron los últimos ruidos.
+—¡Hans nos abandona! —exclamé—. ¡Hans! ¡Hans!
+Estas palabras sólo pude gritarlas con la mente, así que no pudieron salir de mi pecho. Sin embargo, después del primer instante de terror, me avergoncé de mis sospechas contra un hombre cuya conducta hasta entonces no se había hecho sospechosa. Su partida no podía ser una fuga. En lugar de dirigirse hacia la boca de la galería, se internaba más en ella. De abrigar criminales designios, habría marchado en opuesta dirección. Este razonamiento me calmó un poco y entré en otro orden de ideas.
+Sólo un grave motivo hubiera podido arrancar de su reposo al pacifico Hans. ¿Iba a hacer un descubrimiento? ¿Habría oído en el silencio de la noche algún murmullo que no había llegado hasta mí?
+
+RESPUESTA REAL:
+No hay evidencia suficiente en los fragmentos.
+IDs citados: (ninguno)
+
+==============================================================================
+E05 (sin respuesta (obra fuera del corpus), sin respuesta)
+Pregunta: 
+¿Qué le sucede al capitán Nemo al final de La isla misteriosa?
+Esperado: No hay evidencia suficiente: La isla misteriosa no está en el corpus. [] (evidencia: )
+
+PASAJES ENVIADOS AL MODELO:
+  D02-C20-P08  similitud=0.564
+  D02-C24-P05  similitud=0.546
+  D02-C24-P13  similitud=0.543
+
+[D02-C20-P08] Veinte mil leguas de viaje submarino, Primera parte: Capítulo XX
+Eran las tres de la tarde y la marea alcanzaba ya casi la pleamar. El Nautilus se acercó a aquella isla, todavía intacta en mi memoria con su hilera de pandanes. Navegábamos a unas dos millas de la isla, cuando, súbitamente, un choque me derribó. El Nautilus acababa de tocar en un escollo, y quedó inmovilizado tras bascular ligeramente a babor. Cuando me reincorporé, vi en la plataforma al capitán Nemo y a su segundo examinando la situación del barco y hablando en su incomprensible idioma.
+A dos millas, por estribor, se divisaba la isla Gueboroar, cuya costa se redondeaba desde el Norte al Oeste como un inmenso brazo. Hacia el Sur y el Este el reflujo comenzaba a dejar al descubierto las crestas de algunos arrecifes de coral. Habíamos tocado de lleno y en uno de esos mares que tienen mareas pobres, lo que dificultaba la puesta a flote del Nautilus. Sin embargo, éste no parecía haber sufrido ninguna avería gracias a la extraordinaria solidez de su casco. Pero si no podía abrirse ni irse a pique, sí corría el riesgo, en cambio, de permanecer para siempre aprisionado en esos escollos. Así, tal vez había acabado allí su carrera el aparato submarino del capitán Nemo.
+
+[D02-C24-P05] Veinte mil leguas de viaje submarino, Primera parte: Capítulo XXIV
+-Va a morir de aquí a dos horas.
+-¿No hay nada que hacer?
+-Nada.
+Pude ver cómo se crispaban las manos del capitán Nemo, y cómo brotaban las lágrimas de sus ojos, que yo no hubiera creído hechos para llorar.
+Durante algunos momentos seguí observando al agonizante, cuya palidez iba aumentando bajo la luz eléctrica que iluminaba su lecho mortal. Miraba su rostro inteligente, surcado de prematuras arrugas labradas tal vez hacía tiempo por la desgracia, si no por la miseria.
+Trataba de sorprender el secreto de su vida en las últimas palabras que pudieran dejar escapar sus labios.
+-Puede usted retirarse, señor Aronnax -me dijo el capitán Nemo.
+Dejé al capitán en el camarote del agonizante y volví al mío, muy emocionado por aquella escena. Durante todo el día me sentí agitado por siniestros presentimientos. Dormí mal aquella noche, y en los momentos de duermevela creí oír lejanos suspiros, y algo así como una fúnebre salmodia. ¿Sería aquello una plegaria de difuntos en esa lengua que yo no podía comprender?
+Al día siguiente, por la mañana, cuando subí al puente hallé allí al capitán Nemo. Nada más verme me dijo:
+-Señor profesor, ¿desea hacer hoy una excursión submarina?
+-¿Con mis compañeros?
+-Si quieren.
+-Estamos a sus órdenes, capitán.
+-Vayan, pues, a ponerse sus escafandras.
+
+[D02-C24-P13] Veinte mil leguas de viaje submarino, Primera parte: Capítulo XXIV
+Sólo entonces comprendí que aquel calvero era un cementerio, el agujero, una tumba, y el objeto oblongo, el cuerpo del hombre que había muerto durante la noche. ¡El capitán Nemo y los suyos habían venido a enterrar a su compañero en esa última residencia común, en el fondo inaccesible del océano! ¡No! ¡Nunca mi espíritu se había sentido tan sobrecogido como en aquel momento! ¡Jamás me había sentido embargado por una emoción tan impresionante como aquélla! ¡No quería ver lo que estaban viendo mis ojos!
+Pero la tumba iba tomando forma lentamente. Sobresaltados, huían los peces de aquí y de allá. Se oía resonar el hierro del pico sobre el suelo calcáreo y de vez en cuando sobre algún sílex perdido en el fondo de las aguas. El agujero se iba alargando y ensanchando y pronto se convirtió en una fosa suficientemente profunda para albergar el cuerpo.
+Los portadores se acercaron a ella. El cuerpo, envuelto en un tejido de biso blanco, descendió a su húmeda tumba. El capitán Nemo, los brazos cruzados sobre el pecho, y todos los demás, se arrodillaron en la actitud de la plegaria... Mis dos compañeros y yo nos inclinamos religiosamente. Se recubrió la tumba con los restos arrancados al suelo, formando una ligera protuberancia.
+
+RESPUESTA REAL:
+No hay evidencia suficiente en los fragmentos.
+IDs citados: (ninguno)
+
+==============================================================================
+E06 (limitación: combinar dos fragmentos y calcular, respondible)
+Pregunta: 
+¿Cuántas libras más ofreció Phileas Fogg en su oferta final por el elefante que en su primera oferta de compra?
+Esperado: Mil libras (primera oferta de compra: mil; oferta final: dos mil). [La vuelta al mundo en ochenta días, Cap. XI] (evidencia: D01-C11-P13;D01-C11-P14)
+
+PASAJES ENVIADOS AL MODELO:
+  D01-C11-P13  similitud=0.642
+  D01-C11-P14  similitud=0.596
+  D01-C12-P12  similitud=0.498
+
+[D01-C11-P13] La vuelta al mundo en ochenta días, Capítulo XI
+Pero los elefantes son caros en la India, donde comienzan a escasear. Los machos que convienen para las luchas de los circos, son muy solicitados. Estos animales no se reproducen sino raras veces cuando están domesticados, de tal suerte, que solamente pueden obtenerlos cazándolos. Por eso están muy cuidados; y cuando mister Fogg preguntó al indio si quería alquilarle su elefante, el indio se negó a ello resueltamente.
+Fogg insistió y ofreció un precio excesivo por el animal, diez libras por hora. Denegación. ¿Veinte libras? Denegación también. ¿Cuarenta libras? Siempre la misma denegación. Picaporte brincaba a cada puja. Pero el indio no se dejaba tentar.
+Era una buena suma, sin embargo. Suponiendo que el elefante echase quince horas hasta Allahabad, eran seiscientas libras lo que producía para su dueño.
+Phileas Fogg, sin acalorarse, propuso entonces la compra del animal y le ofreció mil libras.
+El indio no quería vender. Tal vez el perillán olfateaba un buen negocio.
+Sir Francis Cromarty llevó a mister Fogg aparte y le recomendó que reflexionase antes de excederse. Phileas Fogg respondió a su compañero que no tenía costumbre de obrar sin reflexión, que se trataba, en fin de cuentas, de una apuesta de veinte mil libras, que ese elefante le era necesario, y que aun pagándolo veinte veces más de lo que valía, lo poseería.
+
+[D01-C11-P14] La vuelta al mundo en ochenta días, Capítulo XI
+Mister Fogg se acercó de nuevo al indio, cuyos ojuelos encendidos por la codicia dejaron ver que no se trataba para él sino de una cuestión de precio. Phileas Fogg ofreció sucesivamente mil doscientas libras, después mil quinientas, en seguida mil ochocientas, y por último dos mil. Picaporte, tan coloradote de ordinario, estaba pálido de emoción.
+A las dos mil libras el indio se entregó.
+-¡Por mis babuchas -exclamó Picaporte-, a buen precio hay quien pone la carne de elefante!
+Arreglado el negocio, ya no faltaba más que guía, lo cual fue más fácil. Un joven parsi, de rostro inteligente, ofreció sus servicios. Mister Fogg aceptó y le prometió una gruesa remuneración, lo cual no podía menos de contribuir a redoblar su inteligencia.
+Sacaron y equiparon al elefante sin tardanza. El parsi conocía perfectamente el oficio de "mahut" o cornac. Cubrió con una especie de hopalanda los lomos del elefante y dispuso por cada lado dos especies de cuévanos bastante poco confortables.
+Phileas Fogg pagó al indio en billetes de Banco, que extrajo del famoso saco. Parecía ciertamente que se sacaban de las entrañas de Picaporte. Después, mister Fogg ofreció a sir Francis Cromarty trasladarlo a la estación de Hallahabad. El brigadier general aceptó. Un viajero más no podía fatigar al gigantesco elefante.
+
+[D01-C12-P12] La vuelta al mundo en ochenta días, Capítulo XII
+-¿Pero adónde la llevan?
+-A la pagoda de Pillaji, a dos millas de aquí. Allí pasará la noche aguardando la hora del sacrificio.
+-Y este sacrificio, ¿se verificará?
+-Mañana, con los primeros albores del día.
+Después de esta respuesta, el guía hizo salir al elefante de la espesura y montó sobre su cuello. Pero en el momento en que iba a excitarlo con un silbido particular, mister Fogg lo detuvo, y dirigiéndose a sir Francis Cromarty, le dijo:
+-¿Y si salvásemos a esa mujer?
+-¡Salvar a esa mujer, señor Fogg!- Exclamó el brigadier general.
+-Tengo todavía doce horas de adelanto y puedo dedicarlas a esto.
+-¡Sois entonces hombre de corazón!- Dijo sir Francis Cromarty.
+-Algunas veces- respondió sencillamente Phileas Fogg-, cuando me sobra tiempo.
+
+RESPUESTA REAL:
+[ D01-C11-P13 ] 1000 libras  
+[ D01-C12-P12 ] 2000 libras
+IDs citados: D01-C11-P13, D01-C12-P12
+

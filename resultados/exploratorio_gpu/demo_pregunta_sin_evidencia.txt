@@ -1,0 +1,30 @@
+﻿
+PREGUNTA: ¿Cuántos años tenía el elefante Kiouni? 
+
+PASAJES QUE LLEGARON AL MODELO (k = 3 )
+
+[D01-C11-P12] La vuelta al mundo en ochenta días, Capítulo XI  (similitud 0.377)
+Cinco minutos después, Phileas Fogg, sir Francis Cromarty y Picaporte llegaban cerca, de una choza adherida a una cerca formada por altas empalizadas. En la choza habia un indio, y en la cerca, un elefante. El indio introdujo a mister Fogg y a sus dos compañeros en la cerca.
+Allí se encontraron en presencia de un animal medio domesticado, que su propietario domaba, no para hacerlo animal de carga, sino de pelea. Con este fin había comenzado por modificar el carácter naturalmente apacible del elefante, procurando conducirlo gradualmente a ese paroxismo de furor llamado "muths" en lengua india, y esto manteniéndolo durante tres meses con azúcar y manteca. Este tratamiento puede parecer poco apropiado para obtener semejante resultado, pero no deja de ser empleado con éxito por los criadores. Afortunadamente para Fogg, el elefante en cuestión llevaba poco tiempo de ese régimen, y el "muths" no se había declarado todavía.
+Kiouni- así se llamaba el animal- podía, como todos sus congéneres, hacer durante mucho tiempo una marcha rápida, y, a falta de otra cabalgadura, Phileas Fogg resolvió utilizarlo.
+
+[D01-C12-P02] La vuelta al mundo en ochenta días, Capítulo XII  (similitud 0.368)
+En cuanto a Picaporte, apostado sobre el lomo del animal y directamente sometido a los vaivenes, cuidaba muy bien, según se lo había recomendado su amo, de no tener la lengua entre los dientes, porque se la podía cortar rasa. El buen muchacho, ora despedido hacia el cuello del elefante, ora hacia las ancas, daba volteretas como un clown sobre el trampolín; pero en medio de sus saltos de carpa se reía y bromeaba, sacando de vez en cuando un terrón de azúcar, que el inteligente Kiouni tomaba con la trompa, sin interrumpir un solo instante su trote regular.
+Después de dos horas de marcha, el guía detuvo al elefante y le dio una hora de descanso. El animal devoró ramas y arbustos después de haber bebido en una charca inmediata. Sir Francis Cromarty no se quejó de esta parada, pues estaba molido. Mister Fogg parecía estar tan fresco como si acabara de salir de su cama.
+-¡Pero es de hierro!- Respondió Picaporte, que se ocupaba en preparar un almuerzo breve.
+
+[D04-C17-P08] Cinco semanas en globo, Capítulo XVII  (similitud 0.368)
+Sonaron otros diez disparos. El elefante dio un salto tan espantoso que la barquilla y el globo crujieron como si se hubiesen partido, y al doctor se le cayó el hacha de las manos.
+La pérdida del hacha, que fue a parar al suelo, complicaba la situación de una manera terrible, pues el cable del ancla, reciamente asegurado, no podía ni ser desatado ni cortado por los cuchillos de los viajeros. El globo se aproximaba rápidamente al bosque cuando el animal, en el momento de levantar la cabeza, recibió un balazo en un ojo. Entonces se detuvo, vaciló, sus rodillas se doblaron y presentó su pecho al cazador.
+-Una bala en el corazón -dijo éste, descargando una vez más la carabina.
+El elefante lanzó un grito de dolor y de agonía; se incorporó momentáneamente, haciendo ondear la trompa, y cayó desplomado sobre uno de sus colmillos, que se rajó de arriba abajo. Estaba muerto.
+-¡Se ha partido un colmillo! -exclamó Kennedy-. En Inglaterra, el marfil se paga a treinta y cinco guineas las cien libras.
+-¿Tanto? --dijo Joe, bajando a tierra por la cuerda del ancla.
+-¿De qué sirve echar cuentas, amigo Dick? -respondió el doctor Fergusson-. ¿Traficamos acaso nosotros con marfil? ¿Hemos venido aquí para hacer fortuna?
+
+RESPUESTA DEL MODELO:
+No hay evidencia suficiente en los fragmentos.
+
+IDs CITADOS: (ninguno) 
+¿Alguna cita fuera del contexto enviado?: no hay citas 
+El asistente indica que la evidencia es insuficiente.

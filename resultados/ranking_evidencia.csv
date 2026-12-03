@@ -1,0 +1,10 @@
+"archivo","id_pregunta","evidencia","posiciones","mejor_posicion","en_top3","en_top5","en_top10"
+"preguntas.csv","P01","D01-C03-P11;D01-C04-P05","3;13",3,TRUE,TRUE,TRUE
+"preguntas.csv","P02","D04-C07-P01;D04-C07-P07","2;1",1,TRUE,TRUE,TRUE
+"preguntas.csv","P03","D03-C06-P06;D03-C06-P07","1;15",1,TRUE,TRUE,TRUE
+"preguntas.csv","P04","D01-C11-P14;D01-C16-P09","2;67",2,TRUE,TRUE,TRUE
+"preguntas.csv","P05","D02-C13-P01","1",1,TRUE,TRUE,TRUE
+"preguntas_extra.csv","E01","D03-C11-P05","2",2,TRUE,TRUE,TRUE
+"preguntas_extra.csv","E02","D02-C12-P11","11",11,FALSE,FALSE,FALSE
+"preguntas_extra.csv","E03","D04-C07-P01","5",5,FALSE,TRUE,TRUE
+"preguntas_extra.csv","E06","D01-C11-P13;D01-C11-P14","1;2",1,TRUE,TRUE,TRUE

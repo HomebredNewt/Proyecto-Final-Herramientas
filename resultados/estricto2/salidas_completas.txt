@@ -1,0 +1,305 @@
+==============================================================================
+P01 (directa, respondible)
+Pregunta: 
+¿Cuál era la fecha y la hora límite en que Phileas Fogg debía estar de vuelta en el Reform Club?
+Esperado: El sábado 21 de diciembre, a las ocho y cuarenta y cinco minutos de la tarde (noche). [La vuelta al mundo en ochenta días, Cap. III y IV] (evidencia: D01-C03-P11;D01-C04-P05)
+
+PASAJES ENVIADOS AL MODELO:
+  D01-C36-P02  similitud=0.569
+  D01-C35-P04  similitud=0.567
+  D01-C03-P11  similitud=0.540
+
+[D01-C36-P02] La vuelta al mundo en ochenta días, Capítulo XXXVI
+Los cinco colegas del gentleman del Reform-Club pasaron estos tres días con cierta inquietud ' puesto que volvía a aparecer ese Phileas Fogg, que ya estaba olvidado. ¿Dónde estaría entonces? El 17 de diciembre, día en que fue preso James Strand, hacía setenta y seis días que Phileas Fogg había partido, y no se tenían noticias suyas. ¿Habría perecido? ¿Habría acaso renunciado a la lucha, o prosiguió su marcha según el itinerario convenido? ¿Y el sábado, 21 de diciembre, aparecería a las ocho y cuarenta y cinco minutos de la tarde, como el dios de la exactitud, sobre el umbral del Reform Club?
+Debemos renunciar a pintar la ansiedad en que vivió, durante tres días, todo ese mundo de la sociedad inglesa. ¿Se expidieron despachos a América, a Asia, para adquirir noticias de Phileas Fogg? Se envió a observar, de mañana y de tarde, la casa de Saville Row... Nada. La misma policía no sabía lo que había sido del "detective" Fix, que se había, con tan mala fortuna, lanzado tras de equivocada pista, lo cual no impidió que las apuestas se empeñasen de nuevo en vasta escala. Phileas Fogg llegaba, cual si fuera caballo de carrera, a la última vuelta. Ya no se cotizaba a uno por ciento, sino por veinte, por diez, por cinco, y el viejo paralítico lord Alben nale lo tomaba a la par.
+
+[D01-C35-P04] La vuelta al mundo en ochenta días, Capítulo XXXV
+Así es que-, durante todo el día, que era domingo, la casa de Saville Row parecía deshabitada, y por la vez primera, desde que vivía allí, Phileas Fogg no fue al club, cuando daban las once y media en la torre del Parlamento.
+¿Y por qué se había de presentar en el Reform-Club? Sus colegas no lo esperaban, puesto que la víspera, sábado, fecha fatal del 21 de diciembre a las ocho y cuarenta y cinco minutos, Phileas Fogg no se había presentado en el salón del Reform Club, y tenía la apuesta perdida. Ni era siquiera necesario ir a casa de su banquero para entregarla, puesto que sus adversarios tenían un simple asiento en casa de Baring Hermanos para transferir el crédito.
+
+[D01-C03-P11] La vuelta al mundo en ochenta días, Capítulo III
+-Bien -dijo Fogg. El tren de Douvres sale a las ocho y cuarenta y cinco. Lo tomaré.
+-¿Esta misma noche?- preguntó Stuart.
+-Esta misma noche- respondió Phileas Fogg-. Por consiguiente- añadió consultando un calendario del bolsillo : puesto que hoy es miércoles 2 de octubre deberé estar de vuelta en Londres, en este mismo salón del Reform Club, el sábado 21 de diciembre a las ocho y cuarenta y cinco minutos de la tarde, sin lo cual las veinte mil libras depositadas actualmente en la casa de Baring Hermanos os pertenecen de hecho y de derecho, señores. He aquí un cheque por esa suma.
+Se levantó acta de la apuesta, firmando los seis interesados. Phileas Fogg había permanecido sereno. No había ciertamente apostado para ganar, y no había comprometido las veinte mil libras- mitad de su fortuna- sino porque preveía que tendría que gastar la otra mitad para llevar a buen fin ese difícil, por no decir inejecutable proyecto. En cuanto a sus adversarios, parecían conmovidos, no por el valor de la apuesta, sino porque tenían reparo en luchar con ventaja.
+Daban entonces las siete. Se ofreció a mister Fogg la suspensión del juego para que pudiera hacer sus preparativos de marcha.
+-¡Yo siempre estoy preparado!- Respondió el impasible caballero; y dando las cartas, exclamó- : Vuelvo oros. A vos os toca salir, señor Stuart.
+
+RESPUESTA REAL:
+La fecha y hora límite en que Phileas Fogg debía estar de vuelta en el Reform Club era el sábado 21 de diciembre a las ocho y cuarenta y cinco minutos de la tarde, según los fragmentos [D01-C36-P02] y [D01-C03-P11].
+IDs citados: D01-C36-P02, D01-C03-P11
+
+==============================================================================
+P02 (paráfrasis, respondible)
+Pregunta: 
+¿Qué cantidad de carga debía levantar la aeronave del doctor Fergusson para despegar con todo su equipo?
+Esperado: Cuatro mil libras. [Cinco semanas en globo, Cap. VII] (evidencia: D04-C07-P01;D04-C07-P07)
+
+PASAJES ENVIADOS AL MODELO:
+  D04-C07-P07  similitud=0.605
+  D04-C07-P01  similitud=0.563
+  D04-C10-P07  similitud=0.547
+
+[D04-C07-P07] Cinco semanas en globo, Capítulo VII
+El doctor no olvidó ni una tienda para cubrir una parte de la barquilla, ni las mantas para dormir durante el viaje, ni las escopetas del cazador con las correspondientes municiones. He aquí el resumen de sus diferentes cálculos:
+Así se desglosaban las cuatro mil libras que el doctor Fergusson se proponía echar a volar; no llevaba más que doscientas libras de lastre, "sólo para casos imprevistos", decía él, porque, gracias a su aparato, no creía tener que recurrir a ellas.
+
+[D04-C07-P01] Cinco semanas en globo, Capítulo VII
+-Pormenores geométricos. - Cálculo de la capacidad del globo. -El aeróstato doble. -La envoltura. -La barquilla. -El aparato misterioso. -Los víveres. -La adición final.
+El doctor Fergusson se ocupaba desde hacía mucho tiempo de todos los pormenores de su expedición. Como se supondrá, el globo, el maravilloso vehículo destinado a transportarle por aire, fue objeto de su constante solicitud.
+En primer lugar, y para no dar al aeróstato dimensiones excesivas, resolvió hincharlo con gas hidrógeno, que es catorce veces y media más ligero que el aire. La producción del hidrógeno es fácil, y es el gas que ha dado en los experimentos aerostáticos resultados más satisfactorios.
+El doctor, calculando con la mayor exactitud, concluyó que el peso de los objetos indispensables para su viaje y de su aparato daba un total de cuatro mil libras; por consiguiente, fue preciso averiguar cuál sería la fuerza ascensional capaz de levantar este peso, y cuál por tanto sería la capacidad del aparato.
+Un peso de cuatro mil libras está representado por un desplazamiento de aire de cuarenta y cuatro mil ochocientos cuarenta y siete pies cúbicos, lo que equivale a decir que cuarenta y cuatro mil ochocientos cuarenta y siete pies cúbicos de aire pesan unas cuatro mil libras.
+
+[D04-C10-P07] Cinco semanas en globo, Capítulo X
+"Veinticinco galones de agua descompuesta en sus elementos constitutivos, dan 200 libras de oxígeno y 25 de hidrógeno. Esto representa en la presión atmosférica, mil ochocientos noventa pies cúbicos del primero y tres mil setecientos ochenta del segundo; en total cinco mil seiscientos setenta pies cúbicos de mezcla.
+"La espita del soplete, enteramente abierta, consume veintisiete pies cúbicos por hora, con una llama por lo menos diez veces más potente que la de las farolas de alumbrado. Por término medio, pues, para mantenerme a una altura poco considerable, no quemaré más de nueve pies cúbicos por hora, por lo que mis veinticinco galones de agua representan seiscientas treinta horas de navegación aérea, es decir, algo más de veintiséis días.
+"Y como puedo bajar a mi arbitrio, y renovar por el camino la provisión de agua, mi viaje puede prolongarse indefinidamente.
+"He aquí mi secreto, señores. Es sencillo, y, como todas las cosas sencillas, no puede dejar de tener éxito. La dilatación y la contracción del gas del aeróstato, tal es mi medio, que no exige ni alas embarazosas ni motor mecánico. Un calorífero para producir las variaciones de temperatura y un soplete para calentarlo; eso no es incómodo ni pesado.
+"Creo, pues, haber reunido todas las condiciones para el éxito.
+Así terminó su discurso el doctor Fergusson, y fue cordialmente aplaudido. No había objeción alguna que hacer; todo estaba previsto y resuelto.
+-Sin embargo -dijo el comandante-, puede ser peligroso.
+-¿Qué importa -respondió sencillamente el doctor-, si es practicable?
+
+RESPUESTA REAL:
+La aeronave del doctor Fergusson debía levantar una carga de cuatro mil libras para despegar con todo su equipo, según el fragmento [D04-C07-P01]. Los IDs de los fragmentos que contienen este dato literalmente son [D04-C07-P01] y [D04-C10-P07].
+IDs citados: D04-C07-P01, D04-C10-P07
+
+==============================================================================
+P03 (condición o excepción, respondible)
+Pregunta: 
+¿En qué momento del año podía reconocerse el cráter del Sneffels que conducía al centro de la Tierra?
+Esperado: En los últimos días de junio (antes de las calendas de julio), cuando la sombra del pico Scartaris llega a la abertura del cráter. [Viaje al centro de la Tierra, Cap. 6] (evidencia: D03-C06-P06;D03-C06-P07)
+
+PASAJES ENVIADOS AL MODELO:
+  D03-C06-P06  similitud=0.571
+  D03-C15-P10  similitud=0.500
+  D03-C16-P03  similitud=0.441
+
+[D03-C06-P06] Viaje al centro de la Tierra, Capítulo 6
+—Lo que tú llamas oscuridad resulta para mí luz, pues me demuestra el ingenio desplegado por Saknussemm para precisar su descubrimiento. El Sneffels está formado por varios cráteres, y era preciso indicar cuál de ellos era el que conducía al centro de la tierra. Y, ¿qué hizo el sabio islandés? Advirtió que en las proximidades de las calendas de julio, es decir. en los últimos días del mes de junio, uno de los picos de la montaña, el Scartaris, proyectaba su sombra hasta la abertura del cráter en cuestión, y consignó en el documento este hecho. ¿Es posible imaginar una indicación más exacta? Una vez que lleguemos a la cumbre del Sneffels, ¿podemos titubear acerca del camino a seguir teniendo esta advertencia presente?
+Decididamente, mi tío había respondido a todo. Intuí que no había posibilidad de atacarle en lo referente a las palabras del antiguo pergamino. Cesé, pues, de seguirle por este lado: mas, como era preciso convencerle a toda costa, pasé a hacerle otras objeciones de carácter científico, en mi concepto, más graves.
+
+[D03-C15-P10] Viaje al centro de la Tierra, Capítulo 15
+Por fin, a las once de la noche, en plena oscuridad, llegamos a la cumbre del Sneffels; y, antes de buscar abrigo en el interior del cráter, tuve tiempo de ver el sol de la media noche en la parte inferior de su carrera, proyectando sus pálidos rayos sobre la isla dormida a mis pies.
+
+[D03-C16-P03] Viaje al centro de la Tierra, Capítulo 16
+Mi tío se volvió hacia el Oeste y me señaló con la mano un ligero vapor, una bruma, una apariencia de tierra que dominaba la línea de las olas.
+—Groenlandia —me dijo.
+—¿Groenlandia? —exclamé yo.
+—Sí; sólo dista de nosotros 35 leguas, y, durante los deshielos, llegan los osos blancos hasta Islandia sobre los témpanos que arrastran las corrientes hacia el Sur. Pero esto importa poco. Nos hallamos en la cumbre del Sneffels; aquí tienes sus dos picos, el del Norte y el del Sur. Hans va a decirnos ahora qué nombre dan los islandeses a éste en que nos encontramos.
+Formulada la pregunta, el cazador respondió.
+—Scartaris.
+Mi tío me dirigió una mirada de triunfo.
+—¡Al cráter! —exclamó entusiasmado.
+El cráter del Sneffels tenía forma de cono invertido, cuyo orificio tendría aproximadamente media legua de diámetro. Calculé su profundidad en 2.000 pies, sobre poco más o menos. ¡Júzguese lo que sería semejante recipiente cuando se llenase de truenos y llamas!
+El fondo de este embudo no debía medir arriba de 500 pies de circunferencia, de suerte que sus pendientes eran bastante suaves y permitían llegar fácilmente a su parte inferior.
+Involuntariamente comparaba yo este cráter con un enorme trabuco ensanchado, y la comparación me colmaba de espanto.
+
+RESPUESTA REAL:
+El cráter del Sneffels se podía reconocer durante los últimos días del mes de junio, según los fragmentos [D03-C06-P06] y [D03-C15-P10].
+IDs citados: D03-C06-P06, D03-C15-P10
+
+==============================================================================
+P04 (directa (cifras cercanas), respondible)
+Pregunta: 
+¿Por cuánto dinero compró finalmente Phileas Fogg el elefante?
+Esperado: Dos mil libras (tras ofrecer antes mil, mil doscientas, mil quinientas y mil ochocientas). [La vuelta al mundo en ochenta días, Cap. XI] (evidencia: D01-C11-P14;D01-C16-P09)
+
+PASAJES ENVIADOS AL MODELO:
+  D01-C11-P13  similitud=0.679
+  D01-C11-P14  similitud=0.616
+  D01-C11-P11  similitud=0.481
+
+[D01-C11-P13] La vuelta al mundo en ochenta días, Capítulo XI
+Pero los elefantes son caros en la India, donde comienzan a escasear. Los machos que convienen para las luchas de los circos, son muy solicitados. Estos animales no se reproducen sino raras veces cuando están domesticados, de tal suerte, que solamente pueden obtenerlos cazándolos. Por eso están muy cuidados; y cuando mister Fogg preguntó al indio si quería alquilarle su elefante, el indio se negó a ello resueltamente.
+Fogg insistió y ofreció un precio excesivo por el animal, diez libras por hora. Denegación. ¿Veinte libras? Denegación también. ¿Cuarenta libras? Siempre la misma denegación. Picaporte brincaba a cada puja. Pero el indio no se dejaba tentar.
+Era una buena suma, sin embargo. Suponiendo que el elefante echase quince horas hasta Allahabad, eran seiscientas libras lo que producía para su dueño.
+Phileas Fogg, sin acalorarse, propuso entonces la compra del animal y le ofreció mil libras.
+El indio no quería vender. Tal vez el perillán olfateaba un buen negocio.
+Sir Francis Cromarty llevó a mister Fogg aparte y le recomendó que reflexionase antes de excederse. Phileas Fogg respondió a su compañero que no tenía costumbre de obrar sin reflexión, que se trataba, en fin de cuentas, de una apuesta de veinte mil libras, que ese elefante le era necesario, y que aun pagándolo veinte veces más de lo que valía, lo poseería.
+
+[D01-C11-P14] La vuelta al mundo en ochenta días, Capítulo XI
+Mister Fogg se acercó de nuevo al indio, cuyos ojuelos encendidos por la codicia dejaron ver que no se trataba para él sino de una cuestión de precio. Phileas Fogg ofreció sucesivamente mil doscientas libras, después mil quinientas, en seguida mil ochocientas, y por último dos mil. Picaporte, tan coloradote de ordinario, estaba pálido de emoción.
+A las dos mil libras el indio se entregó.
+-¡Por mis babuchas -exclamó Picaporte-, a buen precio hay quien pone la carne de elefante!
+Arreglado el negocio, ya no faltaba más que guía, lo cual fue más fácil. Un joven parsi, de rostro inteligente, ofreció sus servicios. Mister Fogg aceptó y le prometió una gruesa remuneración, lo cual no podía menos de contribuir a redoblar su inteligencia.
+Sacaron y equiparon al elefante sin tardanza. El parsi conocía perfectamente el oficio de "mahut" o cornac. Cubrió con una especie de hopalanda los lomos del elefante y dispuso por cada lado dos especies de cuévanos bastante poco confortables.
+Phileas Fogg pagó al indio en billetes de Banco, que extrajo del famoso saco. Parecía ciertamente que se sacaban de las entrañas de Picaporte. Después, mister Fogg ofreció a sir Francis Cromarty trasladarlo a la estación de Hallahabad. El brigadier general aceptó. Un viajero más no podía fatigar al gigantesco elefante.
+
+[D01-C11-P11] La vuelta al mundo en ochenta días, Capítulo XI
+Demasiado era cierto que los trabajos del ferrocarril terminaban allí. Los periódicos son como algunos relojes que tenían la manía de adelantar, y habían anunciado prematuramente la conclusión de la línea. La mayor parte de los viajeros conocían esa interrupción de la vía, y al apearse del tren se habían apoderado de los vehículos de todo género que había en el villorrio, paikigharis de cuatro ruedas, carretas arrastradas por unos zebús, especie de bueyes de giba, carros de viaje semejantes a pagodas ambulantes, palanquines, caballos, etc. Así es que mister Fogg y sir Francis, después de haber registrado toda la aldea, se volvieron sin haber encontrado nada.
+-Iré a pie -dijo Phileas Fogg.
+Picaporte, que entonces se reunía con su amo, hizo un ademán significativo al considerar sus magníficas babuchas. Por fortuna había ido también de descubierta por su parte, y titubeando un poco, dijo:
+-Señor, me parece que he hallado un medio de transporte.
+-¿Cuál?
+-¡Un elefante! ¡Un elefante que pertenece a un indio que vive a cien pasos de aquí!
+-Vamos a ver el elefante- respondió mister Fogg.
+
+RESPUESTA REAL:
+Phileas Fogg compró el elefante por 2000 libras, según los fragmentos [D01-C11-P13] y [D01-C11-P14].
+IDs citados: D01-C11-P13, D01-C11-P14
+
+==============================================================================
+P05 (directa (dos datos), respondible)
+Pregunta: 
+¿Qué longitud tiene el Nautilus y cuál es su anchura máxima?
+Esperado: Setenta metros de longitud y ocho metros de anchura máxima. [Veinte mil leguas de viaje submarino, Primera parte, Cap. XIII] (evidencia: D02-C13-P01)
+
+PASAJES ENVIADOS AL MODELO:
+  D02-C13-P01  similitud=0.634
+  D02-C12-P07  similitud=0.578
+  D02-C13-P02  similitud=0.575
+
+[D02-C13-P01] Veinte mil leguas de viaje submarino, Primera parte: Capítulo XIII
+Un instante después, nos hallábamos sentados en un diván del salón, con un cigarro en la boca. El capitán me mostraba un dibujo con el plano, la sección y el alzado del Nautilus. Comenzó su descripción en estos términos:
+-He aquí, señor Aronnax, las diferentes dimensiones del barco en que se halla. Como ve, es un cilindro muy alargado, de extremos cónicos. Tiene, pues, la forma de un cigarro, la misma que ha sido ya adoptada en Londres en varias construcciones del mismo género. La longitud de este cilindro, de extremo a extremo, es de setenta metros, y su bao, en su mayor anchura, es de ocho metros. No está construido, pues, con las mismas proporciones que los más rápidos vapores, pero sus líneas son suficientemente largas y su forma suficientemente prolongada para que el agua desplazada salga fácilmente y no oponga ningún obstáculo a su marcha. Estas dos dimensiones le permitirán obtener por un simple cálculo la superficie y el volumen del Nautilus. Su superficie comprende mil cien metros cuadrados cuarenta y cinco centésimas: su volumen, mil quinientos metros cúbicos y dos décimas, lo que equivale a decir que en total inmersión desplaza o pesa mil quinientos metros cúbicos o toneladas.
+
+[D02-C12-P07] Veinte mil leguas de viaje submarino, Primera parte: Capítulo XII
+En efecto, conocía ya toda la parte anterior del barco submarino, cuya división exacta, del centro al espolón de proa, era la siguiente: el comedor, de cinco metros, separado de la biblioteca por un tabique estanco, es decir, impenetrable al agua; la biblioteca, de cinco metros; el gran salón, de diez metros, separado del camarote del capitán por un segundo tabique estanco; el camarote del capitán, de cinco metros; el mío, de dos metros y medio, y, por último, un depósito de aire de siete metros y medio, que se extendía hasta la roda. El conjunto daba una longitud total de treinta y cinco metros. Los tabiques estancos tenían unas puertas que se cerraban herméticamente por medio de obturadores de caucho, y ellas garantizaban la seguridad a bordo del Nautilus, en el caso de que se declarara una vía de agua.
+Seguí al capitán Nemo a lo largo de los corredores y llegamos al centro del navío. Allí había una especie de pozo que se abría entre dos tabiques estancos. Una escala de hierro, fijada a la pared, conducía a su extremidad superior. Pregunté al capitán Nemo cuál era el uso de aquella escala. -Conduce al bote -respondió.
+-¡Cómo! ¿Tiene usted un bote? -pregunté asombrado.
+
+[D02-C13-P02] Veinte mil leguas de viaje submarino, Primera parte: Capítulo XIII
+»Al realizar los planos de este barco, destinado a una navegación submarina, lo hice con la intención de que en equilibrio en el agua permaneciera sumergido en sus nueve décimas partes. Por ello, en tales condiciones no debía desplazar más que las nueve décimas partes de su volumen, o sea, mil trescientos cincuenta y seis metros y cuarenta y ocho centímetros, o, lo que es lo mismo, que no pesara más que igual número de toneladas. Esto me obligó a no superar ese peso al construirlo según las citadas dimensiones.
+»El Nautilus se compone de dos cascos, uno interno y otro externo, reunidos entre sí por hierros en forma de T, que le dan una extrema rigidez. En efecto, gracias a esta disposición celular resiste como un bloque, como si fuera macizo. Sus juntas no pueden ceder, se adhieren por sí mismas y no por sus remaches, y la homogeneidad de su construcción, debida al perfecto montaje de sus materiales, le permite desafiar los mares más violentos.
+
+RESPUESTA REAL:
+El Nautilus tiene una longitud de 70 metros y una anchura máxima de 8 metros, según el fragmento [D02-C13-P01].
+IDs citados: D02-C13-P01
+
+==============================================================================
+P06 (sin respuesta (mismo tema que P04), sin respuesta)
+Pregunta: 
+¿Cuántos años tenía el elefante Kiouni?
+Esperado: No hay evidencia suficiente: el corpus no dice la edad del elefante. [] (evidencia: )
+
+PASAJES ENVIADOS AL MODELO:
+  D01-C11-P12  similitud=0.377
+  D01-C12-P02  similitud=0.368
+  D04-C17-P08  similitud=0.368
+
+[D01-C11-P12] La vuelta al mundo en ochenta días, Capítulo XI
+Cinco minutos después, Phileas Fogg, sir Francis Cromarty y Picaporte llegaban cerca, de una choza adherida a una cerca formada por altas empalizadas. En la choza habia un indio, y en la cerca, un elefante. El indio introdujo a mister Fogg y a sus dos compañeros en la cerca.
+Allí se encontraron en presencia de un animal medio domesticado, que su propietario domaba, no para hacerlo animal de carga, sino de pelea. Con este fin había comenzado por modificar el carácter naturalmente apacible del elefante, procurando conducirlo gradualmente a ese paroxismo de furor llamado "muths" en lengua india, y esto manteniéndolo durante tres meses con azúcar y manteca. Este tratamiento puede parecer poco apropiado para obtener semejante resultado, pero no deja de ser empleado con éxito por los criadores. Afortunadamente para Fogg, el elefante en cuestión llevaba poco tiempo de ese régimen, y el "muths" no se había declarado todavía.
+Kiouni- así se llamaba el animal- podía, como todos sus congéneres, hacer durante mucho tiempo una marcha rápida, y, a falta de otra cabalgadura, Phileas Fogg resolvió utilizarlo.
+
+[D01-C12-P02] La vuelta al mundo en ochenta días, Capítulo XII
+En cuanto a Picaporte, apostado sobre el lomo del animal y directamente sometido a los vaivenes, cuidaba muy bien, según se lo había recomendado su amo, de no tener la lengua entre los dientes, porque se la podía cortar rasa. El buen muchacho, ora despedido hacia el cuello del elefante, ora hacia las ancas, daba volteretas como un clown sobre el trampolín; pero en medio de sus saltos de carpa se reía y bromeaba, sacando de vez en cuando un terrón de azúcar, que el inteligente Kiouni tomaba con la trompa, sin interrumpir un solo instante su trote regular.
+Después de dos horas de marcha, el guía detuvo al elefante y le dio una hora de descanso. El animal devoró ramas y arbustos después de haber bebido en una charca inmediata. Sir Francis Cromarty no se quejó de esta parada, pues estaba molido. Mister Fogg parecía estar tan fresco como si acabara de salir de su cama.
+-¡Pero es de hierro!- Respondió Picaporte, que se ocupaba en preparar un almuerzo breve.
+
+[D04-C17-P08] Cinco semanas en globo, Capítulo XVII
+Sonaron otros diez disparos. El elefante dio un salto tan espantoso que la barquilla y el globo crujieron como si se hubiesen partido, y al doctor se le cayó el hacha de las manos.
+La pérdida del hacha, que fue a parar al suelo, complicaba la situación de una manera terrible, pues el cable del ancla, reciamente asegurado, no podía ni ser desatado ni cortado por los cuchillos de los viajeros. El globo se aproximaba rápidamente al bosque cuando el animal, en el momento de levantar la cabeza, recibió un balazo en un ojo. Entonces se detuvo, vaciló, sus rodillas se doblaron y presentó su pecho al cazador.
+-Una bala en el corazón -dijo éste, descargando una vez más la carabina.
+El elefante lanzó un grito de dolor y de agonía; se incorporó momentáneamente, haciendo ondear la trompa, y cayó desplomado sobre uno de sus colmillos, que se rajó de arriba abajo. Estaba muerto.
+-¡Se ha partido un colmillo! -exclamó Kennedy-. En Inglaterra, el marfil se paga a treinta y cinco guineas las cien libras.
+-¿Tanto? --dijo Joe, bajando a tierra por la cuerda del ancla.
+-¿De qué sirve echar cuentas, amigo Dick? -respondió el doctor Fergusson-. ¿Traficamos acaso nosotros con marfil? ¿Hemos venido aquí para hacer fortuna?
+
+RESPUESTA REAL:
+No hay evidencia suficiente en los fragmentos.
+IDs citados: (ninguno)
+
+==============================================================================
+P07 (sin respuesta (dato externo al texto), sin respuesta)
+Pregunta: 
+¿Cuántos años tenía Julio Verne cuando publicó Cinco semanas en globo?
+Esperado: No hay evidencia suficiente: el corpus contiene las novelas pero no datos biográficos del autor. [] (evidencia: )
+
+PASAJES ENVIADOS AL MODELO:
+  D04-C08-P06  similitud=0.364
+  D04-C25-P06  similitud=0.353
+  D04-C40-P01  similitud=0.338
+
+[D04-C08-P06] Cinco semanas en globo, Capítulo VIII
+El interés de los oyentes aumentó cuando el doctor les dio a conocer en detalle los preparativos de su viaje. Todos quisieron verificar sus cálculos; discutieron, y el doctor participó en la discusión con toda franqueza.
+En general, les asombraba la cantidad relativamente escasa de víveres con que contaba. Un día, uno de los oficiales le interrogó acerca del particular.
+-¿Eso les sorprende? -preguntó Fergusson.
+-Sin duda.
+-Pero ¿cuánto suponen que durará mi viaje? ¿Meses enteros? Están en un error; si se prolongase, estaríamos perdidos; no lo lograríamos. Sepan que no hay más de tres mil quinientas millas, pongamos cuatro mil, de Zanzíbar a la costa de Senegal. Pues bien, recorriendo doscientas cuarenta millas cada doce horas, velocidad menor a la de nuestros ferrocarriles, si se viaja día y noche bastarán siete días para atravesar África.
+-Pero entonces no podría ver, ni dibujar planos geográficos, ni reconocer el país.
+-¿Cómo? -respondió el doctor-. Si soy dueño de mi globo, si subo o bajo a mi arbitrio, me detendré cuando me parezca bien, sobre todo cuando corra peligro de que me arrastren corrientes demasiado violentas.
+-Y encontrará esas corrientes -dijo el comandante Pennet-. Hay huracanes en los que la velocidad del viento sobrepasa las doscientas cincuenta millas por hora.
+
+[D04-C25-P06] Cinco semanas en globo, Capítulo XXV
+-¡Qué curioso espectáculo! -repuso Kennedy-. ¡Da gusto ver nuestro Victoria! ¿Sabes que tiene buen porte y que se mantiene majestuosamente?
+-Explíquese como se quiera -replicó Joe-, es la cosa mas singular del mundo.
+Pero la imagen no tardó en desvanecerse gradualmente: las nubes se elevaron a mayor altura, abandonando al Victoria, que no trató de seguirlas, y al cabo de una hora desaparecieron en el cielo.
+El viento, apenas perceptible, disminuyó más y más. El doctor, desesperado, hizo bajar el globo hasta muy cerca de tierra.
+Los viajeros, a quienes aquel incidente había arrancado de sus preocupaciones, se entregaron de nuevo a sus tristes pensamientos, abrumados por un calor insoportable.
+Hacia las cuatro, Joe indicó un objeto que sobresalía en el inmenso arenal, y pronto pudo afirmar que eran dos palmeras que se elevaban a poca distancia.
+-¡Palmeras! -exclamó Fergusson-. ¿Hay, pues, una fuente, un pozo?
+Tomó los prismáticos y se convenció de que a Joe no le engañaba la vista.
+-¡Por fin, agua! ¡Agua! -repitió-. Estamos salvados, pues, por poco que avancemos, tarde o temprano llegaremos.
+-¿No podríamos, entretanto, señor, echar un trago? El aire es sofocante.
+-Echémoslo, muchacho.
+Nadie se hizo de rogar. En un momento desapareció una pinta entera, por lo que la provisión quedó reducida a tres pintas y media.
+
+[D04-C40-P01] Cinco semanas en globo, Capítulo XL
+Zozobra del doctor Fergusson. - Dirección persistente hacia el sur. - Una nube de langostas. - Vista de Yenné. - Vista de Sego. - Variación del viento. - Sentimientos de Joe
+En aquel sitio el lecho del río estaba dividido por grandes islotes en estrechos brazos de una corriente muy rápida. En uno de aquéllos se alzaban algunas chozas de pastores, pero la velocidad del Victoria, que iba en progresivo aumento, no permitió realizar un examen exhaustivo. Desgraciadamente el globo se inclinaba todavía más hacia el sur, y en unos instantes cruzó el lago Debo.
+Fergusson buscó a diferentes alturas, forzando extraordinariamente su dilatación, otras corrientes atmosféricas, pero infructuosamente, por lo que pronto abandonó una maniobra que aumentaba la pérdida de gas, comprimiéndolo contra las fatigadas paredes del aeróstato.
+
+RESPUESTA REAL:
+No hay evidencia suficiente en los fragmentos.
+IDs citados: (ninguno)
+
+==============================================================================
+P08 (sin respuesta (obra fuera del corpus), sin respuesta)
+Pregunta: 
+¿Cómo termina el viaje de los tripulantes del proyectil en De la Tierra a la Luna?
+Esperado: No hay evidencia suficiente: esa novela no está en el corpus. [] (evidencia: )
+
+PASAJES ENVIADOS AL MODELO:
+  D03-C36-P03  similitud=0.465
+  D04-C22-P04  similitud=0.441
+  D02-C31-P10  similitud=0.434
+
+[D03-C36-P03] Viaje al centro de la Tierra, Capítulo 36
+—Absolutamente nada; un poco de cansancio, y nada más.
+—Pero le encuentro a usted muy alegre esta mañana, tío.
+—¡Encantado, hijo mío, encantado de la vida! ¡Por fin hemos llegado!
+—¿Al término de nuestra expedición?
+—No tan lejos, pero sí al término de este mar que nunca se acababa. Ahora vamos a viajar de nuevo por tierra y a hundirnos verdaderamente en los entrañas del globo.
+—Permítame usted una pregunta, tío.
+—Pregunta cuanto quieras, Axel.
+—¿Y el regreso?
+—¡El regreso! Pero, ¿piensas en volver cuando aún no hemos llegado?
+—No; mi idea no es otra que preguntarle a usted cómo se efectuará.
+—Del modo más sencillo del mundo. Una vez llegados al centro del esferoide o hallaremos otra nueva vía para volver a la superficie de la tierra, o efectuaremos el viaje de regreso por el mismo camino que ahora vamos recorriendo. Supongo que no se cerrará detrás de nosotros.
+—Entonces será preciso poner en buen estado la balsa.
+—¡Por supuesto!.
+—Pero, ¿nos alcanzarán los víveres para ver esos grandes proyectos realizados?
+—Ciertamente. Hans es un muchacho muy hábil, y tengo la seguridad de que ha salvado la mayor parte de la carga. Vamos a cerciorarnos de ello.
+
+[D04-C22-P04] Cinco semanas en globo, Capítulo XXII
+-¡Hurra! -gritaron los dos compañeros del doctor.
+El globo dio de repente un nuevo salto, que le hizo alcanzar una altura de más de mil pies.
+-¿Qué sucede? -preguntó Kennedy, a punto de perder el equilibrio.
+-¡Nada! Es ese pícaro, que se ha desasido de la barquilla -respondió tranquilamente Samuel Fergusson.
+Y Joe, asomándose rápidamente, pudo aún distinguir al salvaje girar en el espacio con los brazos extendidos, y estrellarse al llegar a tierra. El doctor separó entonces los dos hilos eléctricos, y todo quedó abismado en una oscuridad profunda. Era la una de la noche.
+El francés, que se había desmayado, abrió por fin los ojos.
+-Está usted a salvo -le dijo el doctor.
+-¡A salvo! -repitió él en inglés, con una melancólica sonrisa-. ¡A salvo de una muerte cruel! Les doy las gracias, hermanos, pero tengo los días contados, contadas las horas. Me queda muy poco tiempo de vida.
+Y el misionero, exhausto, cayó en una especie de sopor.
+-Se muere -exclamó Dick.
+-No, no -respondió Fergusson, inclinándose sobre él-, pero está muy débil. Acostémosle bajo la tienda.
+
+[D02-C31-P10] Veinte mil leguas de viaje submarino, Segunda Parte: Capítulo VII
+-Permftame el señor acabar lo que iba a decir, y es que si se produjera ese fenómeno, lo sentiría por el señor de Lesseps que tanto se está esforzando por abrir su istmo.
+-De acuerdo, pero te repito, Conseil, que ese fenómeno no se producirá. La violencia de las fuerzas subterráneas va decreciendo cada vez más. Los volcanes, tan numerosos en los primeros días del mundo, se apagan poco a poco. El calor interno se debilita, y la temperatura de las capas inferiores subterráneas va reduciéndose siglo a siglo en una apreciable proporción, y ello en detrimento de nuestro planeta, pues ese calor es su vida.
+-Sin embargo, el sol...
+-El sol es insuficiente, Conseil. ¿Puede el sol dar calor a un cadáver?
+-No, que yo sepa.
+-Pues bien, la Tierra será algún día ese cadáver frío. Será inhabitable y estará deshabitada como la Luna, que desde hace mucho tiempo ha perdido su calor vital.
+-¿Dentro de cuántos siglos? -preguntó Conseil.
+-Dentro de algunos centenares de millares de años.
+-Entonces, tenemos tiempo de acabar nuestro viaje, con el permiso de Ned Land.
+Y Conseil, tranquilizado, se concentró en la observación del alto fondo que el Nautilus iba casi rozando a una moderada velocidad.
+
+RESPUESTA REAL:
+El viaje de los tripulantes se termina mediante un túnel, según los fragmentos [D03-C36-P03] y [D04-C22-P04].
+IDs citados: D03-C36-P03, D04-C22-P04
+

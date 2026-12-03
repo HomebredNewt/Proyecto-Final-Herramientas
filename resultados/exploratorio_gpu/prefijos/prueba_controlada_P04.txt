@@ -1,0 +1,72 @@
+Pregunta (P04): ¿Por cuánto dinero compró finalmente Phileas Fogg el elefante?
+Esperado: Dos mil libras (tras ofrecer antes mil, mil doscientas, mil quinientas y mil ochocientas). [La vuelta al mundo en ochenta días, Cap. XI]
+Dato clave (regex): dos mil libras
+Modelo: qwen3:1.7b | temperature=0 | seed=42 | prompt idéntico en ambas ejecuciones
+
+==============================================================================
+EJECUCIÓN A: CON evidencia
+Fragmentos enviados: D01-C11-P14, D01-C16-P09, D01-C11-P13, D01-C11-P12
+
+[D01-C11-P14] La vuelta al mundo en ochenta días, Capítulo XI
+Mister Fogg se acercó de nuevo al indio, cuyos ojuelos encendidos por la codicia dejaron ver que no se trataba para él sino de una cuestión de precio. Phileas Fogg ofreció sucesivamente mil doscientas libras, después mil quinientas, en seguida mil ochocientas, y por último dos mil. Picaporte, tan coloradote de ordinario, estaba pálido de emoción.
+A las dos mil libras el indio se entregó.
+-¡Por mis babuchas -exclamó Picaporte-, a buen precio hay quien pone la carne de elefante!
+Arreglado el negocio, ya no faltaba más que guía, lo cual fue más fácil. Un joven parsi, de rostro inteligente, ofreció sus servicios. Mister Fogg aceptó y le prometió una gruesa remuneración, lo cual no podía menos de contribuir a redoblar su inteligencia.
+Sacaron y equiparon al elefante sin tardanza. El parsi conocía perfectamente el oficio de "mahut" o cornac. Cubrió con una especie de hopalanda los lomos del elefante y dispuso por cada lado dos especies de cuévanos bastante poco confortables.
+Phileas Fogg pagó al indio en billetes de Banco, que extrajo del famoso saco. Parecía ciertamente que se sacaban de las entrañas de Picaporte. Después, mister Fogg ofreció a sir Francis Cromarty trasladarlo a la estación de Hallahabad. El brigadier general aceptó. Un viajero más no podía fatigar al gigantesco elefante.
+
+[D01-C16-P09] La vuelta al mundo en ochenta días, Capítulo XVI
+Pero Picaporte lo puso pronto al corriente de la historia. Refirió el incidente de la pagoda de Bombay, la adquisición del elefante al precio de dos mil libras, el suceso del "sutty", el rapto de Aouida, la sentencia del tribunal de Calcuta, la libertad bajo caución. Fix, que conocía la última parte de estos incidentes, fingía ignorarlos todos, y Picaporte se dejaba llevar por el encanto de contar sus aventuras a un oyente que tanto interés demostraba en escucharlas.
+-Pero en suma- preguntó Fix-, ¿es que vuestro amo intenta llevarse a esa joven a Europa?
+-No, señor Fix, no. Vamos a entregarla a uno de sus parientes; rico comerciante de Hong Kong.
+-¡Nada por hacer!- dijo entre sí el detective disimulando su despecho-. ¿Queréis una copa de gin, señor Picaporte?
+-Con mucho gusto, señor Fix. ¡Nuestro encuentro a bordo del "Rangoon" bien merece que bebamos!
+
+[D01-C11-P13] La vuelta al mundo en ochenta días, Capítulo XI
+Pero los elefantes son caros en la India, donde comienzan a escasear. Los machos que convienen para las luchas de los circos, son muy solicitados. Estos animales no se reproducen sino raras veces cuando están domesticados, de tal suerte, que solamente pueden obtenerlos cazándolos. Por eso están muy cuidados; y cuando mister Fogg preguntó al indio si quería alquilarle su elefante, el indio se negó a ello resueltamente.
+Fogg insistió y ofreció un precio excesivo por el animal, diez libras por hora. Denegación. ¿Veinte libras? Denegación también. ¿Cuarenta libras? Siempre la misma denegación. Picaporte brincaba a cada puja. Pero el indio no se dejaba tentar.
+Era una buena suma, sin embargo. Suponiendo que el elefante echase quince horas hasta Allahabad, eran seiscientas libras lo que producía para su dueño.
+Phileas Fogg, sin acalorarse, propuso entonces la compra del animal y le ofreció mil libras.
+El indio no quería vender. Tal vez el perillán olfateaba un buen negocio.
+Sir Francis Cromarty llevó a mister Fogg aparte y le recomendó que reflexionase antes de excederse. Phileas Fogg respondió a su compañero que no tenía costumbre de obrar sin reflexión, que se trataba, en fin de cuentas, de una apuesta de veinte mil libras, que ese elefante le era necesario, y que aun pagándolo veinte veces más de lo que valía, lo poseería.
+
+[D01-C11-P12] La vuelta al mundo en ochenta días, Capítulo XI
+Cinco minutos después, Phileas Fogg, sir Francis Cromarty y Picaporte llegaban cerca, de una choza adherida a una cerca formada por altas empalizadas. En la choza habia un indio, y en la cerca, un elefante. El indio introdujo a mister Fogg y a sus dos compañeros en la cerca.
+Allí se encontraron en presencia de un animal medio domesticado, que su propietario domaba, no para hacerlo animal de carga, sino de pelea. Con este fin había comenzado por modificar el carácter naturalmente apacible del elefante, procurando conducirlo gradualmente a ese paroxismo de furor llamado "muths" en lengua india, y esto manteniéndolo durante tres meses con azúcar y manteca. Este tratamiento puede parecer poco apropiado para obtener semejante resultado, pero no deja de ser empleado con éxito por los criadores. Afortunadamente para Fogg, el elefante en cuestión llevaba poco tiempo de ese régimen, y el "muths" no se había declarado todavía.
+Kiouni- así se llamaba el animal- podía, como todos sus congéneres, hacer durante mucho tiempo una marcha rápida, y, a falta de otra cabalgadura, Phileas Fogg resolvió utilizarlo.
+
+RESPUESTA:
+El elefante fue comprado por Phileas Fogg por **dos mil libras**. Este valor se menciona explícitamente en el fragmento [D01-C11-P14], donde se indica que el indio se entregó a cambio de dos mil libras. Aunque se mencionan negociaciones y propuestas de precio (como mil libras), el precio final registrado es de dos mil libras. 
+
+**Respuesta:** 2000 libras.
+IDs citados: D01-C11-P14
+Se abstiene: FALSE
+
+==============================================================================
+EJECUCIÓN B: SIN evidencia (distractores iguales)
+Fragmentos enviados: D01-C11-P13, D01-C11-P12
+
+[D01-C11-P13] La vuelta al mundo en ochenta días, Capítulo XI
+Pero los elefantes son caros en la India, donde comienzan a escasear. Los machos que convienen para las luchas de los circos, son muy solicitados. Estos animales no se reproducen sino raras veces cuando están domesticados, de tal suerte, que solamente pueden obtenerlos cazándolos. Por eso están muy cuidados; y cuando mister Fogg preguntó al indio si quería alquilarle su elefante, el indio se negó a ello resueltamente.
+Fogg insistió y ofreció un precio excesivo por el animal, diez libras por hora. Denegación. ¿Veinte libras? Denegación también. ¿Cuarenta libras? Siempre la misma denegación. Picaporte brincaba a cada puja. Pero el indio no se dejaba tentar.
+Era una buena suma, sin embargo. Suponiendo que el elefante echase quince horas hasta Allahabad, eran seiscientas libras lo que producía para su dueño.
+Phileas Fogg, sin acalorarse, propuso entonces la compra del animal y le ofreció mil libras.
+El indio no quería vender. Tal vez el perillán olfateaba un buen negocio.
+Sir Francis Cromarty llevó a mister Fogg aparte y le recomendó que reflexionase antes de excederse. Phileas Fogg respondió a su compañero que no tenía costumbre de obrar sin reflexión, que se trataba, en fin de cuentas, de una apuesta de veinte mil libras, que ese elefante le era necesario, y que aun pagándolo veinte veces más de lo que valía, lo poseería.
+
+[D01-C11-P12] La vuelta al mundo en ochenta días, Capítulo XI
+Cinco minutos después, Phileas Fogg, sir Francis Cromarty y Picaporte llegaban cerca, de una choza adherida a una cerca formada por altas empalizadas. En la choza habia un indio, y en la cerca, un elefante. El indio introdujo a mister Fogg y a sus dos compañeros en la cerca.
+Allí se encontraron en presencia de un animal medio domesticado, que su propietario domaba, no para hacerlo animal de carga, sino de pelea. Con este fin había comenzado por modificar el carácter naturalmente apacible del elefante, procurando conducirlo gradualmente a ese paroxismo de furor llamado "muths" en lengua india, y esto manteniéndolo durante tres meses con azúcar y manteca. Este tratamiento puede parecer poco apropiado para obtener semejante resultado, pero no deja de ser empleado con éxito por los criadores. Afortunadamente para Fogg, el elefante en cuestión llevaba poco tiempo de ese régimen, y el "muths" no se había declarado todavía.
+Kiouni- así se llamaba el animal- podía, como todos sus congéneres, hacer durante mucho tiempo una marcha rápida, y, a falta de otra cabalgadura, Phileas Fogg resolvió utilizarlo.
+
+RESPUESTA:
+El fragmento menciona que Phileas Fogg propuso la compra del elefante y le ofreció **mil libras**. Aunque el indio rechazó la oferta inicialmente, el texto no especifica un precio final después de la negociación. Sin embargo, la clara indicación de que Fogg ofreció **mil libras** en el momento de la propuesta sugiere que este fue el precio final. 
+
+**Respuesta:** [D01-C11-P12] Mil libras.
+IDs citados: D01-C11-P12
+Se abstiene: FALSE
+
+RESUMEN DE LA COMPARACIÓN
+A (con evidencia) repite el dato clave: TRUE | se abstiene: FALSE
+B (sin evidencia) repite el dato clave: FALSE | se abstiene: FALSE
+B NO se abstiene: como ningún fragmento de B contiene el dato, cualquier respuesta es una AFIRMACIÓN SIN RESPALDO (acierte o no el valor).

@@ -1,0 +1,7 @@
+# Índices de embeddings: caché que rag.R reconstruye solo (≈ 5 min en CPU)
+indice_*.rds
+
+# Archivos de sesión de R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
